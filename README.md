@@ -1,16 +1,20 @@
-## Hi there 👋
 
-<!--
-**RA3Dcipher/RA3Dcipher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm RA3Dcipher 👋
 
-Here are some ideas to get you started:
+### Cybersecurity | Networking | Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a technology enthusiast interested in understanding how systems work, how networks communicate, and how digital environments can be secured.
+
+### Currently Exploring
+- 🛡️ Cybersecurity Fundamentals
+- 🌐 Computer Networking
+- 🐧 Linux & System Administration
+- 🔐 Ethical Hacking
+- 💻 Programming & Problem Solving
+
+### My Philosophy
+> Learn how it works. Understand how to secure it.
+
+---
+
+**LEARN • BUILD • SECURE**
